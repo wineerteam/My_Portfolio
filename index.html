@@ -1,610 +1,389 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description"
-    content="Sunil Kumar Yadav — B.Tech Computer Science Student, DSA & Full-Stack Development.">
-  <meta name="keywords"
-    content="Sunil Kumar Yadav, portfolio, DSA, MERN stack, React, Node.js, DSA & Competitive Programming, Developer">
-  <meta property="og:title" content="Sunil Kumar Yadav | DSA & Full-Stack Development">
-  <meta property="og:description"
-    content="Portfolio of Sunil Kumar Yadav — DSA, DSA & Competitive Programming, MERN Stack Development, and AI projects.">
-  <title>Sunil Kumar Yadav | Competitive Programmer &amp; MERN Developer</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sunil Kumar Yadav | MERN Stack Developer & AI Engineer</title>
+<meta name="description" content="Suni1 Kum4r Yadav —  MERN Stack Developer, AI Engineer and Competitive Programmer. MERN, FastAPI, Generative AI, RAG.">
+<meta property="og:title" content="Sunil Kumar Yadav | MERN Stack Developer & AI Engineer">
+<meta property="og:url" content="https://sunil-portfolio-2026.vercel.app">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23f2b705'/><text x='50' y='70' font-size='58' text-anchor='middle' font-family='sans-serif' font-weight='700' fill='%232d291f'>S</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f2e7;--card:#fffcf3;--ink:#2d291f;--muted:#6a6250;--sun:#f2b705;--hl:#ffe16b;--line:#e8dcb4;--brown:#805314}
+.dark{--bg:#1b1915;--card:#26231c;--ink:#ece6d6;--muted:#b4ab95;--hl:#6b5510;--line:#3d3728;--brown:#f5c84c}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font:400 1.06rem/1.7 Inter,sans-serif;background:var(--bg);color:var(--ink);overflow-x:clip;transition:background .4s,color .4s}
+h1,h2,h3,.num,.brand{font-family:'Space Grotesk',sans-serif;line-height:1.15}
+h1{font-size:clamp(2.7rem,7vw,5.2rem);letter-spacing:-.03em}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:14px}
+.sub{margin-bottom:24px}
+h3{font-size:1.25rem;margin:8px 0}
+a{color:inherit;text-decoration:none}
+p{color:var(--muted)}
+b,strong{color:var(--ink)}
+mark{color:var(--ink);font-weight:600;background:linear-gradient(var(--hl),var(--hl)) left 90%/100% 45% no-repeat;transition:background-size 1.2s .3s;padding:0 2px}
+.js mark{background-size:0 45%}
+.js mark.in{background-size:100% 45%}
+#sun{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.progress{position:fixed;top:0;left:0;width:100%;height:4px;background:var(--sun);transform-origin:left;transform:scaleX(0);z-index:50}
+.ring{position:fixed;top:0;left:0;width:34px;height:34px;margin:-17px;border:2px solid var(--sun);border-radius:50%;pointer-events:none;z-index:99;translate:-99px -99px;transition:scale .25s,background .25s}
+.ring.big{scale:1.8;background:#f2b70522}
+nav{position:fixed;top:12px;left:4%;right:4%;z-index:40;display:flex;align-items:center;gap:14px;padding:10px 22px;border:1px solid var(--line);border-radius:50px;background:var(--card)}
+.brand{font-weight:700;font-size:1.25rem;margin-right:auto}
+.brand .dot{display:inline-block;width:9px;height:9px;background:var(--sun);border-radius:50%;margin-left:3px}
+nav ul{display:flex;gap:20px;list-style:none;font-size:.92rem;font-weight:500}
+nav ul a{padding-bottom:4px;border-bottom:3px solid transparent}
+nav ul a:hover,nav ul a.active{border-color:var(--sun)}
+.icon{background:none;border:0;cursor:pointer;color:var(--ink);display:grid;place-items:center;padding:4px}
+.icon svg{width:22px;height:22px;display:block}
+#menu{display:none}
+section{max-width:1120px;margin:auto;padding:86px 24px}
+.hero{min-height:100vh;display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center;padding-top:130px}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);padding:5px 16px;border-radius:30px;font-size:.85rem;font-weight:600;margin-bottom:18px}
+.pulse{width:9px;height:9px;background:#16a34a;border-radius:50%;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.type{font:700 clamp(1.3rem,3vw,1.9rem) 'Space Grotesk',sans-serif;color:var(--brown);min-height:2.4em;display:flex;align-items:center}
+.type::after{content:'|';margin-left:3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:40px;border:2px solid var(--sun);background:var(--sun);color:#2d291f;font:600 .93rem Inter,sans-serif;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn.alt{background:transparent;color:var(--ink)}
+.btn:hover{transform:translateY(-4px);box-shadow:0 10px 24px #f2b70555}
+.btn:disabled{opacity:.6;cursor:not-allowed;transform:none;box-shadow:none}
+.btn.active{background:var(--sun);color:#2d291f}
+.btn .ic{width:15px;height:15px}
+.hero-visual{position:relative;display:flex;justify-content:center;align-items:center;min-height:420px}
+.photo{width:min(280px,70vw);aspect-ratio:4/5;border-radius:28px;overflow:hidden;border:6px solid var(--card);box-shadow:0 24px 60px #b4860033;background:var(--hl)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo-fallback{width:100%;height:100%;display:grid;place-items:center;font:700 4rem 'Space Grotesk',sans-serif;background:linear-gradient(135deg,var(--hl),var(--sun));color:var(--ink)}
+.hero-mini{position:absolute;width:190px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.14);animation:floaty 5s ease-in-out infinite;transition:box-shadow .3s}
+.hero-mini:hover{box-shadow:0 22px 50px rgba(242,183,5,.4)}
+.hm1{left:0;bottom:10px}
+.hm2{right:0;top:10px;animation-delay:1.2s}
+.hm-bar{display:block;font-size:.68rem;font-weight:700;padding:6px 10px;background:var(--ink);color:var(--bg);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hero-mini img{width:100%;height:105px;object-fit:cover;object-position:top;display:block;background:var(--bg)}
+.hm-label{display:block;font-size:.75rem;font-weight:600;padding:6px 10px}
+.hero-chip{position:absolute;padding:6px 14px;border-radius:30px;background:var(--card);border:1px solid var(--line);font-size:.78rem;font-weight:700;box-shadow:0 10px 25px rgba(0,0,0,.1);animation:floaty 4s ease-in-out infinite}
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%236c63ff'/><stop offset='1' stop-color='%23a855f7'/></linearGradient></defs><text y='.9em' font-size='80' fill='url(%23g)' font-family='sans-serif' font-weight='900'>S</text></svg>">
+.hero-visual{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:14px;justify-items:center;align-items:start}
+.photo{grid-column:1/-1;width:min(260px,68vw);aspect-ratio:4/5;border-radius:28px;overflow:hidden;border:6px solid var(--card);box-shadow:0 24px 60px #b4860033;background:var(--hl)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo-fallback{width:100%;height:100%;display:grid;place-items:center;font:700 4rem 'Space Grotesk',sans-serif;background:linear-gradient(135deg,var(--hl),var(--sun));color:var(--ink)}
+.hero-mini{position:relative;left:auto;right:auto;top:auto;bottom:auto;width:100%;max-width:220px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.14);transition:box-shadow .3s,transform .3s}
+.hero-mini:hover{box-shadow:0 22px 50px rgba(242,183,5,.4);transform:translateY(-4px)}
+.hm1,.hm2{animation:none}
+.hero-chip{position:relative;left:auto;right:auto;top:auto;bottom:auto;display:inline-block;padding:6px 14px;border-radius:30px;background:var(--card);border:1px solid var(--line);font-size:.78rem;font-weight:700;animation:none}
+.chip1{justify-self:end}
+.chip2{justify-self:start}
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
-    rel="stylesheet">
-
-  <link rel="stylesheet" href="style.css">
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;transition:transform .25s,box-shadow .3s}
+.card:hover{transform:translateY(-8px) scale(1.025);box-shadow:0 22px 45px #b4860033}
+.card::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(260px at var(--x,50%) var(--y,50%),#f2b70526,transparent 70%);opacity:0;transition:opacity .3s}
+.card:hover::after{opacity:1}
+.num{display:block;font-size:2.4rem;font-weight:700;color:var(--brown)}
+.marquee{overflow:hidden;background:var(--sun);color:#2d291f;padding:12px 0;white-space:nowrap;font:700 1.2rem 'Space Grotesk',sans-serif}
+.marquee div{display:inline-block;animation:slide 30s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+.filter{margin-bottom:6px}
+.projects{display:flex;flex-direction:column;gap:36px}
+.project{position:sticky;top:calc(88px + var(--i)*18px);display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center}
+.project:hover{transform:scale(1.02)}
+.browser{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.bar{display:flex;align-items:center;gap:10px;padding:10px 12px;background:var(--bg);border-bottom:1px solid var(--line)}
+.dots{display:flex;gap:6px}
+.dots i{width:10px;height:10px;border-radius:50%;background:var(--line);display:block}
+.dots i:first-child{background:#f87171}
+.dots i:nth-child(2){background:#facc15}
+.dots i:nth-child(3){background:#4ade80}
+.url{flex:1;font-size:.76rem;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:3px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted)}
+.live{display:flex;align-items:center;gap:6px;font-size:.75rem;font-weight:700}
+.live i{width:8px;height:8px;border-radius:50%;background:#16a34a;animation:pulse 1.5s infinite}
+.shot{position:relative;display:block;width:100%;aspect-ratio:16/10;background:var(--bg);border:0;padding:0;cursor:zoom-in;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:object-position 2.8s ease,scale .5s}
+.shot:hover img{object-position:bottom;scale:1.02}
+.shot-fallback{display:none;width:100%;height:100%;place-items:center;font:700 3.5rem 'Space Grotesk',sans-serif;background:linear-gradient(135deg,var(--hl),var(--sun));color:var(--ink)}
+.shot.noimg .shot-fallback{display:grid}
+.shot-zoom{position:absolute;left:50%;bottom:12px;translate:-50% 0;background:rgba(0,0,0,.72);color:#fff;font-size:.75rem;font-weight:600;padding:6px 14px;border-radius:30px;opacity:0;transition:opacity .3s;pointer-events:none;white-space:nowrap}
+.shot:hover .shot-zoom{opacity:1}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.tags span{border:1px solid var(--line);background:var(--bg);border-radius:30px;padding:3px 13px;font-size:.8rem;font-weight:600;transition:translate .2s,background .2s}
+.tags span:hover{translate:0 -4px;background:var(--hl)}
+.timeline{border-left:4px solid var(--sun);padding-left:26px;display:grid;gap:22px}
+small{font-weight:600;color:var(--brown)}
+.feat{display:inline-block;background:var(--hl);border-radius:6px;padding:2px 10px;margin-bottom:6px}
+.profile-btn{margin-top:14px}
+form{display:grid;gap:10px}
+label{font-weight:600;font-size:.95rem}
+input,textarea{width:100%;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit}
+input:focus,textarea:focus{outline:0;border-color:var(--sun)}
+#form-status{font-weight:600;min-height:1.5em}
+footer{text-align:center;padding:40px 20px;border-top:1px solid var(--line)}
+.top{position:fixed;right:18px;bottom:18px;width:48px;height:48px;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);border-radius:50%;box-shadow:0 10px 25px rgba(0,0,0,.15);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:30}
+.top.show{opacity:1;pointer-events:auto}
+.top:hover{transform:translateY(-4px)}
+.top svg{width:22px;height:22px}
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.65);backdrop-filter:blur(6px);display:none;place-items:center;padding:20px}
+.lightbox.open{display:grid}
+.lightbox-box{width:min(900px,100%);max-height:90vh;overflow:auto;background:var(--card);border-radius:20px;padding:22px;border:1px solid var(--line)}
+.lightbox-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.lightbox-imgwrap{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.lightbox-imgwrap img{width:100%;max-height:55vh;object-fit:contain;object-position:top;display:block}
+.lightbox-nav{display:flex;justify-content:space-between;align-items:center;margin-top:14px}
+.js .rv{opacity:0;translate:0 60px;transition:opacity .8s,translate .9s cubic-bezier(.16,1,.3,1),transform .25s,box-shadow .3s}
+.js .rv.in{opacity:1;translate:0 0}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.hero-visual{min-height:auto;flex-wrap:wrap;gap:14px}.hero-mini{position:relative;left:auto;right:auto;top:auto;bottom:auto;width:min(300px,82vw);animation:none}.hero-chip{display:none}.project{grid-template-columns:minmax(0,1fr);position:relative;top:0}#menu{display:grid}nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;padding:20px;background:var(--card);border:1px solid var(--line);border-radius:20px}nav ul.open{display:flex}}
+@media(hover:none){.ring{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
-
 <body>
+<script>document.documentElement.classList.add('js')</script>
+<div class="progress" id="progress"></div>
+<div class="ring" id="ring"></div>
+<canvas id="sun"></canvas>
 
-  <!-- Custom Cursor -->
-  <div class="cursor-dot" id="cursorDot"></div>
-  <div class="cursor-ring" id="cursorRing"></div>
+<nav>
+<a href="#home" class="brand">SKY<span class="dot"></span></a>
+<ul id="links">
+<li><a href="#about">About</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#coding">Coding</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<button class="icon" id="theme" type="button" aria-label="Change theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+<button class="icon" id="menu" type="button" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+</nav>
 
-  <!-- Ambient blobs & Auras -->
-  <div class="aura-1"></div>
-  <div class="aura-2"></div>
-  <div class="bg-blob bg-blob-1"></div>
-  <div class="bg-blob bg-blob-2"></div>
-  <div class="bg-blob bg-blob-3"></div>
-
-  <!-- Particle canvas -->
-  <canvas id="particles-canvas"></canvas>
-
-  <div class="page-wrap">
-
-    <!-- =============== 3D SOLAR SYSTEM BACKGROUND ===============
-         CSS-only: Sun + all 8 planets orbit in the background.
-         JavaScript is NOT required for this effect.
-    -->
-    <div class="solar-system" aria-hidden="true">
-      <div class="solar-sun"></div>
-
-      <div class="planet-orbit orbit-mercury">
-        <span class="planet-core mercury"></span>
-      </div>
-      <div class="planet-orbit orbit-venus">
-        <span class="planet-core venus"></span>
-      </div>
-      <div class="planet-orbit orbit-earth">
-        <span class="planet-core earth"></span>
-      </div>
-      <div class="planet-orbit orbit-mars">
-        <span class="planet-core mars"></span>
-      </div>
-      <div class="planet-orbit orbit-jupiter">
-        <span class="planet-core jupiter"></span>
-      </div>
-      <div class="planet-orbit orbit-saturn">
-        <span class="planet-core saturn"></span>
-      </div>
-      <div class="planet-orbit orbit-uranus">
-        <span class="planet-core uranus"></span>
-      </div>
-      <div class="planet-orbit orbit-neptune">
-        <span class="planet-core neptune"></span>
-      </div>
-    </div>
-
-
-    <!-- =============== NAVBAR =============== -->
-    <nav class="navbar" id="navbar">
-      <a href="#hero" class="nav-brand">SKY</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#hero" id="nav-home">Home</a></li>
-        <li><a href="#about" id="nav-about">About</a></li>
-        <li><a href="#resume" id="nav-resume">Resume</a></li>
-        <li><a href="#cp" id="nav-cp">Competitive</a></li>
-        <li><a href="#projects" id="nav-projects">Projects</a></li>
-        <li><a href="#skills" id="nav-skills">Skills</a></li>
-        <li><a href="#experience" id="nav-exp">Experience</a></li>
-        <li><a href="#contact" id="nav-contact">Contact</a></li>
-      </ul>
-    </nav>
-
-    <main>
-
-      <!-- =============== HERO =============== -->
-      <section id="hero" class="hero">
-        <!-- Floating code snippets in background -->
-        <div class="hero-code-bg" aria-hidden="true">
-          <pre class="code-float code-float-1">import javascript from 'react';
-export { React };
-import 'MongoDB';
-
-const MERN = (fullStack) => {
-  autoOptimize();
-  return something;
-}</pre>
-          <pre class="code-float code-float-2">mongoose.export.query({
-  react: ['Node.js', 'Express', 'MongoDB'],
-  mongoDB: source['mongoose']
-});</pre>
-          <pre class="code-float code-float-3">const solve = (problem) => {
-  return dp.optimize(n, states);
-}
-// builds algorithms at scale</pre>
-        </div>
-
-        <div class="hero-content" data-reveal="left">
-          <h1>SUNIL KUMAR<br>YADAV</h1>
-          <p class="hero-subtitle-gradient">DSA &amp;<br>MERN-Stack<br>Developer</p>
-          <p class="hero-tagline">B.Tech Computer Science student focused on DSA, competitive programming, and building
-            full-stack web applications with the MERN stack.</p>
-          <p class="hero-stats-line">LeetCode 1997 &nbsp;|&nbsp; Codeforces 1359 (Pupil)</p>
-          <div class="hero-actions">
-            <a href="#projects" class="btn-hero-cyan" id="hero-projects-btn">View Projects</a>
-            <a href="#contact" class="btn-hero-outline" id="hero-cta">Get in Touch</a>
-          </div>
-        </div>
-
-        <!-- Right side: Bento card grid -->
-        <div class="hero-bento" data-reveal="right">
-          <!-- CP Stats Card (top-left) -->
-          <div class="bento-card bento-cp">
-            <div class="bento-icon bento-icon-cp">
-              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
-                stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="16 18 22 12 16 6"></polyline>
-                <polyline points="8 6 2 12 8 18"></polyline>
-              </svg>
-            </div>
-            <h4 class="bento-card-title">COMPETITIVE<br>PROGRAMMING</h4>
-            <p class="bento-card-detail">Codeforces: <b>1359 (Pupil)</b></p>
-            <p class="bento-card-detail">LeetCode: <b>2033</b></p>
-            <p class="bento-card-detail">GFG DSA Challenge: <b>Finalist</b></p>
-            <p class="bento-card-detail">AWS ImpactX: <b>Finalist</b></p>
-            <p class="bento-card-sub">IIT Bombay Techfest 2025</p>
-          </div>
-
-          <!-- Profile Photo Card (top-right, larger) -->
-          <div class="bento-card bento-profile">
-            <img src="profile.jpg" alt="Sunil Kumar Yadav" class="bento-avatar"
-              onerror="this.src='https://placehold.co/300x380/0d0d20/6c63ff?text=SKY'">
-            <div class="bento-name-overlay">
-              <strong>SUNIL KUMAR<br>YADAV</strong>
-            </div>
-          </div>
-
-          <!-- MERN Stack Card (bottom-left) -->
-          <div class="bento-card bento-mern">
-            <div class="bento-icon-row">
-              <span class="bento-tech-icon"></span>
-              <span class="bento-tech-icon"></span>
-            </div>
-            <h4 class="bento-card-title">MERN STACK</h4>
-            <p class="bento-card-detail">React, Node.js, Express,<br>MongoDB</p>
-            <p class="bento-card-sub">Full-Stack Web Development</p>
-          </div>
-
-          <!-- Contributions Card (bottom-right) -->
-          <div class="bento-card bento-contrib">
-            <div class="bento-icon-row">
-              <span class="bento-tech-icon">💎</span>
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="#a78bfa">
-                <path
-                  d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-              </svg>
-            </div>
-            <h4 class="bento-card-title">CONTRIBUTIONS</h4>
-            <p class="bento-card-detail">GitHub & Projects</p>
-            <!-- GitHub-like activity grid -->
-            <div class="activity-grid" id="activityGrid"></div>
-            <p class="bento-card-sub-right">Development</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- =============== EXPERTISE ARCHITECTURE =============== -->
-      <section id="expertise" class="section expertise-design">
-        <div class="container">
-          <div class="section-label">Development Focus</div>
-          <h2 class="section-title" data-reveal="up">Full-Stack Development</h2>
-          <div class="expertise-grid">
-            <div class="expertise-item" data-reveal="left">
-              <div class="expertise-circle">01</div>
-              <h3>Backend Development</h3>
-              <p>Building secure and reliable backend services and REST APIs for full-stack applications.</p>
-              <div class="expertise-tags">
-                <span>Node.js</span><span>Express</span><span>MongoDB</span>
-              </div>
-            </div>
-            <div class="expertise-item" data-reveal="up">
-              <div class="expertise-circle">02</div>
-              <h3>DSA & Problem Solving</h3>
-              <p>Using Data Structures, Algorithms, and complexity analysis to solve problems efficiently.</p>
-              <div class="expertise-tags">
-                <span>DSA</span><span>Problem Solving</span>
-              </div>
-            </div>
-            <div class="expertise-item" data-reveal="right">
-              <div class="expertise-circle">03</div>
-              <h3>Modern User Interfaces</h3>
-              <p>Creating responsive interfaces and practical web applications using modern frontend technologies.</p>
-              <div class="expertise-tags">
-                <span>React.js</span><span>JavaScript</span><span>Responsive UI</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- =============== ABOUT =============== -->
-      <section id="about" class="section about">
-        <div class="container">
-          <div class="section-label">Who I Am</div>
-          <h2 class="section-title" data-reveal="up">About Me</h2>
-          <div class="section-divider"></div>
-          <div class="about-grid">
-            <div class="about-text" data-reveal="left">
-              <p>Hello! I'm <strong>Sunil</strong>, a Pre-final-year <strong>B.Tech Computer Science</strong> student at <strong>Galgotias University</strong>, focused on <strong>Data Structures & Algorithms</strong> and full-stack development with the <strong>MERN stack</strong>.</p>
-
-<p>I enjoy solving complex problems and building scalable web applications. Currently, I'm strengthening my development and problem-solving skills while preparing for <strong>competitive programming</strong> and exploring <strong>open-source opportunities</strong>.</p>
-
-              <div class="about-chips">
-                <span class="chip"> B.Tech CSE</span>
-                <span class="chip"> MERN Developer</span>
-                <span class="chip"> DSA Focus</span>
-                <span class="chip"> GitHub & Projects</span>
-                <span class="chip"> GFG DSA Finalist</span>
-              </div>
-            </div>
-            <div class="about-image-wrap" data-reveal="right">
-              <img src="images/coding.jpg" alt="Coding workspace" class="about-image"
-                onerror="this.src='https://placehold.co/600x420/0d0d20/6c63ff?text=Coding'">
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- =============== RESUME =============== -->
-      <section id="resume" class="section resume">
-        <div class="container">
-          <div class="section-label">My Background</div>
-          <h2 class="section-title" data-reveal="up">Resume</h2>
-          <div class="section-divider"></div>
-          <div class="resume-grid">
-            <div class="resume-text" data-reveal="left">
-              <p>A quick overview of my education, technical skills, projects, achievements, and certifications.</p>
-              <p>View my latest resume below.</p>
-              <div class="resume-actions">
-                <a href="https://resume-sunil-kumar-yadav.vercel.app/" target="_blank" rel="noopener noreferrer"
-                  class="btn-cta" id="resume-view-btn">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-                    <circle cx="12" cy="12" r="3"></circle>
-                  </svg>
-                  View Resume
-                </a>
-                <a href="https://resume-sunil-kumar-yadav.vercel.app/" target="_blank" class="btn-outline"
-                  id="resume-open-btn">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                    <polyline points="15 3 21 3 21 9"></polyline>
-                    <line x1="10" y1="14" x2="21" y2="3"></line>
-                  </svg>
-                  Open in New Tab
-                </a>
-              </div>
-            </div>
-            <div class="resume-preview" data-reveal="right">
-              <iframe src="https://resume-sunil-kumar-yadav.vercel.app/?embed=true" title="Sunil Kumar Yadav Resume"
-                loading="lazy"></iframe>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- =============== COMPETITIVE PROGRAMMING =============== -->
-      <section id="cp" class="section cp-section">
-        <div class="container">
-          <div class="section-label">Algorithmic Excellence</div>
-          <h2 class="section-title" data-reveal="up">DSA & Competitive Programming</h2>
-          <div class="section-divider"></div>
-          <div class="cp-grid">
-            <div class="cp-stats" data-reveal="left">
-              <div class="cp-stat-card">
-                <div class="cp-icon">⚡</div>
-                <div class="cp-stat-body">
-                  <div class="cp-num">2033</div>
-                  <div class="cp-label">LeetCode Rating</div>
-                </div>
-              </div>
-              <div class="cp-stat-card">
-                <div class="cp-icon">🏆</div>
-                <div class="cp-stat-body">
-                  <div class="cp-num">1359</div>
-                  <div class="cp-label">Codeforces Rating</div>
-                </div>
-              </div>
-              <div class="cp-stat-card">
-                <div class="cp-icon">🥇</div>
-                <div class="cp-stat-body">
-                  <div class="cp-num">Finalist</div>
-                  <div class="cp-label">GeeksforGeeks DSA Challenge</div>
-                </div>
-              </div>
-              <div class="cp-prep">
-                Currently preparing for <strong>DSA &amp; System Design</strong> interviews and working toward
-                <strong>GSoC 2027</strong> contributions.
-              </div>
-            </div>
-            <div class="cp-image-wrap" data-reveal="right">
-              <img src="images/cp.jpg" alt="DSA & Competitive Programming" class="cp-image"
-                onerror="this.src='https://placehold.co/600x420/0d0d20/a78bfa?text=Competitive+Coding'">
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- =============== PROJECTS =============== -->
-      <section id="projects" class="section projects">
-        <div class="container">
-          <div class="section-label">What I Build</div>
-          <h2 class="section-title" data-reveal="up">Projects</h2>
-          <p class="section-subtitle" data-reveal="up">Full-stack and AI projects built to solve practical problems.</p>
-          <div class="projects-grid">
-
-        
-
-    <article class="project-card" data-reveal="up">
-  <div class="project-image-wrap">
-    <img src="images/project2.jpg"
-     alt="SkyGPT – Full Stack AI Chat Platform"
-     onerror="this.src='https://placehold.co/600x320/0d0d20/22d3ee?text=SkyGPT'">
-     
-    <div class="project-image-overlay"></div>
-  </div>
-
-  <div class="project-body">
-    <h3> SkyGPT – MERN Stack AI Chat Platform</h3>
-
-    <p>
-      Full-stack AI chat platform using Gemini API with secure authentication, chat history, and a responsive interface.
-    </p>
-
-    <div class="project-tags">
-      <span class="tag">React.js</span>
-      <span class="tag">Node.js</span>
-      <span class="tag">Express.js</span>
-      <span class="tag">MongoDB</span>
-      <span class="tag">JWT</span>
-      <span class="tag">Vercel</span>
-    </div>
-
-    <a href="https://u-sky-gpt.vercel.app/login"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="project-link"
-      id="project-skygpt">
-      Live Demo
-      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
-        stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-        <line x1="5" y1="12" x2="19" y2="12"></line>
-        <polyline points="12 5 19 12 12 19"></polyline>
-      </svg>
-    </a>
-  </div>
-</article>
-                        
-   <article class="project-card" data-reveal="up">
-
-  <div class="project-image-wrap">
-    <img src="images/project3.jpg"
-         alt="AI ATS Resume Scorer"
-         onerror="this.src='https://placehold.co/600x320/0d0d20/3b82f6?text=ATS+Resume+Scorer'">
-
-    <div class="project-image-overlay"></div>
-  </div>
-
-  <div class="project-body">
-    <h3> AI ATS Resume Scorer</h3>
-
-    <p>
-      AI-powered resume scoring platform that matches resumes with job descriptions and provides ATS-focused feedback.
-    </p>
-
-    <div class="project-tags">
-      <span class="tag">Python</span>
-      <span class="tag">Streamlit</span>
-      <span class="tag">PDF Processing</span>
-      <span class="tag">ATS Analysis</span>
-      <span class="tag">Actionable Feedback</span>
-
-    </div>
-
-    <a href="https://ai-resume-ats-scorer-pw3ws5usjnha5pdz9uyswx.streamlit.app/"
-       target="_blank"
-       rel="noopener noreferrer"
-       class="project-link">
-      Live Demo
-    </a>
-
-  </div>
-
-</article>
-            
-   </div> <!-- projects-grid -->
-  </div> <!-- container -->
-</section> <!-- projects -->
-
-             <!-- =============== SKILLS =============== -->
-<section id="skills" class="section skills">
-  <div class="container">
-    <div class="section-label">My Toolkit</div>
-    <h2 class="section-title" data-reveal="up">Skills</h2>
-    <p class="section-subtitle" data-reveal="up">
-      Core technologies and tools I use for software development.
-    </p>
-
-    <div class="skills-grid" data-reveal="zoom">
-      <div class="skill-card"><span class="skill-icon">🔷</span>C++</div>
-
-      <div class="skill-card"><span class="skill-icon"></span>DSA</div>
-
-      <div class="skill-card"><span class="skill-icon"></span>HTML5</div>
-      <div class="skill-card"><span class="skill-icon"></span>CSS3</div>
-      <div class="skill-card"><span class="skill-icon"></span>JavaScript</div>
-      <div class="skill-card"><span class="skill-icon"></span>Node.js</div>
-      <div class="skill-card"><span class="skill-icon"></span>React.js</div>
-      <div class="skill-card"><span class="skill-icon"></span>MySQL</div>
-      <!-- <div class="skill-card"><span class="skill-icon"></span>MongoDB</div> -->
-      <!-- <div class="skill-card"><span class="skill-icon"></span>Python</div> -->
-
-      <div class="skill-card"><span class="skill-icon"></span>Docker</div>
-      <!-- <div class="skill-card"><span class="skill-icon"></span>AWS</div> -->
-      <div class="skill-card"><span class="skill-icon"></span>Git & GitHub</div>
-    </div>
-  </div>
+<main>
+<section class="hero" id="home">
+<div>
+<span class="badge"><span class="pulse"></span>Greater Noida, India · Available for Internships</span>
+<h1>Sunil Kumar<br>Yadav</h1>
+<div class="type" id="type">MERN Stack Developer</div>
+<p>Building <mark>Scalable</mark> and <mark>Intelligent Applications</mark> with <mark>MERN</mark> and <mark>AI/ML</mark>.</p>
+<div class="btns">
+<a class="btn" href="#projects">View Projects</a>
+<a class="btn alt" href="https://resume-sunil-kumar-yadav.vercel.app/" target="_blank" rel="noopener noreferrer">Resume <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+<a class="btn alt" href="#contact">Hire Me</a>
+</div>
+</div>
+<div class="hero-visual rv">
+<div class="photo"><img src="profile.jpg" alt="Sunil Kumar Yadav" onerror="this.outerHTML='<span class=&quot;photo-fallback&quot;>SKY</span>'"></div>
+<a class="hero-mini hm1" href="#projects" data-depth="16"><span class="hm-bar">AttendX · Live Preview</span><img src="images/attendx-home.png" alt="AttendX homepage preview" onerror="this.remove()"><span class="hm-label">AttendX Homepage</span></a>
+<a class="hero-mini hm2" href="#projects" data-depth="26"><span class="hm-bar">SkyGPT · Live Preview</span><img src="images/skygpt-home.png" alt="SkyGPT homepage preview" onerror="this.remove()"><span class="hm-label">SkyGPT Homepage</span></a>
+<span class="hero-chip chip1" data-depth="10">MERN</span>
+<span class="hero-chip chip2" data-depth="20">AI / ML</span>
+</div>
 </section>
 
-            
+<!-- <div class="marquee" aria-hidden="true"><div>  MERN STACK  •   LLMS  •   RAG  •   FASTAPI  •   DSA  •   Kubernetes (K8s) • &nbsp;</div>
+<div>  MERN STACK •   LLMS  •   RAG  •  FASTAPI  •  DSA  •   Kubernetes (K8s)  &nbsp;</div></div> -->
 
-    <!-- =============== EXPERIENCE =============== -->
-<section id="experience" class="section experience">
-  <div class="container">
-    <div class="section-label">My Journey</div>
-    <h2 class="section-title" data-reveal="up">Experience</h2>
-    <div class="section-divider"></div>
+<div class="marquee" aria-hidden="true"><div>FULL STACK • LLMs • RAG • MERN • FASTAPI • DSA • DOCKER • Kubernetes (K8s) ✦ &nbsp;</div><div>FULL STACK •  LLMs • RAG • MERN • FASTAPI • DSA • DOCKER • Kubernetes (K8s) •&nbsp;</div></div>
 
-    <div class="timeline" data-reveal="up">
 
-      <div class="timeline-item">
-        <div class="timeline-marker"></div>
-        <div class="timeline-content">
-          <div class="timeline-header">
-            <h3>Full-Stack Development</h3>
-            <span class="timeline-date">2026</span>
-          </div>
-          <p class="timeline-role">Projects</p>
-          <p>
-            Built multiple MERN-stack applications including <strong>SkyGPT</strong>,
-            <strong>AI ATS Resume Scorer</strong>
-            using React.js, Node.js, Express.js, MongoDB, Python.
-          </p>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-marker"></div>
-        <div class="timeline-content">
-          <div class="timeline-header">
-            <h3>DSA & Competitive Programming</h3>
-            <span class="timeline-date">2026</span>
-          </div>
-          <p class="timeline-role">LeetCode • Codeforces • GeeksforGeeks</p>
-          <p>
-            Solved <strong>800+ DSA problems</strong> across multiple platforms,
-            strengthening algorithmic thinking, problem-solving, and coding interview skills.
-          </p>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-marker"></div>
-        <div class="timeline-content">
-          <div class="timeline-header">
-            <h3>Certifications & Learning</h3>
-            <span class="timeline-date">2025</span>
-          </div>
-          <p class="timeline-role">Infosys Springboard</p>
-          <p>
-            Completed Software Engineering training covering programming,
-            object-oriented design, databases, SDLC, Git, and software development best practices.
-          </p>
-        </div>
-      </div>
-
-    </div>
-  </div>
+<section id="about">
+<h2 class="rv">About Me</h2>
+<p class="rv sub">Third-year <mark>B.Tech CSE</mark> (2024–2028) at <mark>Galgotias University</mark>. Goal: <mark>secure, scalable</mark> and impactful software.</p>
+<div class="grid">
+<div class="card rv"><span class="num" data-n="8.69">8.69</span>CGPA / 10</div>
+<div class="card rv"><span class="num" data-n="2033">2033</span>LeetCode Rating</div>
+<div class="card rv"><span class="num" data-n="1359">1359</span>Codeforces Rating</div>
+<div class="card rv"><span class="num">100+</span>Users and Testers</div>
+</div>
 </section>
 
+<section id="experience">
+<h2 class="rv">Experience</h2>
+<p class="rv sub">Top priority: <mark>InAmigos AI Internship</mark> completed with <mark>MERN + AI/ML</mark> project work.</p>
+<div class="timeline">
+<div class="card rv"><small class="feat">1 Month · Completed · Featured</small><h3>AI Intern — InAmigos Foundation</h3><p>Applied <mark>MERN Stack</mark> and <mark>AI/ML</mark> skills with project work.</p><div class="tags"><span>AI/ML</span><span>MERN</span><span>Project</span></div></div>
+<div class="card rv"><small>Virtual Internship</small><h3>Prompt Engineering for AI — EduSkills</h3><p>Learned <mark>Prompt Engineering</mark> for LLM applications.</p></div>
+</div>
+</section>
 
-      <!-- =============== CONTACT =============== -->
-      <section id="contact" class="section contact">
-        <div class="container">
-          <div class="section-label">Let's Connect</div>
-          <h2 class="section-title" data-reveal="up">Get in Touch</h2>
-          <p class="section-subtitle" data-reveal="up">Open to internships, collaborations, projects, and meaningful conversations.</p>
+<section id="projects">
+<h2 class="rv">Featured Projects</h2>
+<p class="rv sub">Hover for auto-scroll. Click image to expand. Filter by <mark>AI</mark> or <mark>MERN</mark>.</p>
+<div class="btns filter rv">
+<button class="btn alt active" type="button" data-filter="all">All</button>
+<button class="btn alt" type="button" data-filter="ai">AI</button>
+<button class="btn alt" type="button" data-filter="mern">MERN</button>
+</div>
+<div class="projects">
 
-          <div class="contact-wrapper">
-            <div class="contact-info" data-reveal="left">
-              <h3>Let's build something awesome together </h3>
-              <p>I'm currently open to new opportunities, collaborations, and interesting conversations. Whether it's a
-                project, an internship, or a quick hello — reach out!</p>
-              <div class="contact-methods">
-                <a href="mailto:sunilkumar62001197@gmail.com" class="contact-method cm-email" id="contact-email">
-                  <div class="contact-method-icon">📧</div>
-                  <div class="contact-method-text">
-                    <small>Email</small>
-                    sunilkumar62001197@gmail.com
-                  </div>
-                </a>
-                <a href="tel:6200119772" class="contact-method cm-phone" id="contact-phone">
-                  <div class="contact-method-icon">📱</div>
-                  <div class="contact-method-text">
-                    <small>Phone</small>
-                    +91 6200119772
-                  </div>
-                </a>
-                <a href="https://www.linkedin.com/in/sunil-kumar-yadav-abb468303" target="_blank" rel="noopener noreferrer"
-                  class="contact-method cm-linkedin" id="contact-linkedin">
-                  <div class="contact-method-icon">💼</div>
-                  <div class="contact-method-text">
-                    <small>LinkedIn</small>
-                    sunil-kumar-sky123
-                  </div>
-                </a>
-                <a href="https://github.com/wineerteam" target="_blank" rel="noopener noreferrer"
-                  class="contact-method cm-github" id="contact-github">
-                  <div class="contact-method-icon">🐙</div>
-                  <div class="contact-method-text">
-                    <small>GitHub</small>
-                    wineerteam
-                  </div>
-                </a>
-              </div>
-            </div>
+<article class="card project" style="--i:0" data-tags="ai">
+<div class="browser">
+<div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">sky-attendx.streamlit.app</span><span class="live"><i></i>Live</span></div>
+<button class="shot" type="button" aria-label="Open AttendX preview"><img src="images/attendx-home.png" alt="AttendX homepage screenshot" onerror="this.closest('.shot').classList.add('noimg');this.remove()"><span class="shot-fallback">AX</span><span class="shot-zoom">Click to expand</span></button>
+</div>
+<div><small class="feat">Priority Project</small><h3>AttendX – AI Smart Attendance System</h3><p><mark>AI-powered</mark> smart attendance and <mark>campus intelligence</mark> platform.</p><div class="tags"><span>AI</span><span>Smart Attendance</span><span>Streamlit</span></div><div class="btns"><a class="btn" href="https://sky-attendx.streamlit.app/" target="_blank" rel="noopener noreferrer">Live Demo <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><a class="btn alt" href="https://tinyurl.com/Suni1-ai" target="_blank" rel="noopener noreferrer"><svg class="ic" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> Watch Demo Video</a></div></div>
+</article>
 
-            <form class="contact-form" id="contact-form" data-reveal="right">
-              <div class="form-group">
-                <label for="name">Your Name</label>
-                <input type="text" id="name" name="from_name" placeholder="Enter your name" required>
-              </div>
-              <div class="form-group">
-                <label for="email">Email Address</label>
-                <input type="email" id="email" name="reply_to" placeholder="email@example.com" required>
-              </div>
-              <div class="form-group">
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="5" placeholder="Your message here..." required></textarea>
-              </div>
-              <button type="submit" class="btn-submit" id="form-submit">
-                <span id="btn-text">Send Message </span>
-              </button>
-              <div id="form-status" style="margin-top: 1rem; font-size: 0.9rem; font-weight: 600;"></div>
-            </form>
-          </div>
-        </div>
-      </section>
+<article class="card project" style="--i:1" data-tags="ai">
+<div class="browser">
+<div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">sky-ats · Live Demo</span><span class="live"><i></i>Live</span></div>
+<button class="shot" type="button" aria-label="Open ATS Scorer preview"><img src="images/ats-home.png" alt="AI Resume ATS Scorer homepage screenshot" onerror="this.closest('.shot').classList.add('noimg');this.remove()"><span class="shot-fallback">ATS</span><span class="shot-zoom">Click to expand</span></button>
+</div>
+<div><h3>AI Resume ATS Scorer</h3><p>AI resume analysis with <mark>ATS scoring</mark> against job descriptions.</p><div class="tags"><span>Python</span><span>Streamlit</span><span>AI</span></div><div class="btns"><a class="btn" href="https://tinyurl.com/sky-ats" target="_blank" rel="noopener noreferrer">Live Demo <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></div></div>
+</article>
 
-    </main>
+<article class="card project" style="--i:2" data-tags="ai mern">
+<div class="browser">
+<div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">u-sky-gpt.vercel.app/login</span><span class="live"><i></i>Live</span></div>
+<button class="shot" type="button" aria-label="Open SkyGPT preview"><img src="images/skygpt-home.png" alt="SkyGPT homepage screenshot" onerror="this.closest('.shot').classList.add('noimg');this.remove()"><span class="shot-fallback">SG</span><span class="shot-zoom">Click to expand</span></button>
+</div>
+<div><h3>SkyGPT – AI Chat Application</h3><p><mark>MERN</mark> AI chatbot using <mark>Gemini API</mark>, secure login and history.</p><div class="tags"><span>React</span><span>Node.js</span><span>MongoDB</span><span>JWT</span></div><div class="btns"><a class="btn" href="https://u-sky-gpt.vercel.app/login" target="_blank" rel="noopener noreferrer">Live Demo <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></div></div>
+</article>
 
-    <!-- =============== FOOTER =============== -->
-    <footer class="footer">
-      <div class="footer-inner">
-        <span class="footer-brand">SKY</span>
-        <p>© <span id="year"></span> Sunil Kumar Yadav. Handcrafted with ❤️ by me.</p>
-        <div class="footer-links">
-          <a href="https://github.com/wineerteam" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="https://www.linkedin.com/in/sunil-kumar-yadav-abb468303" target="_blank"
-            rel="https://www.linkedin.com/in/sunil-kumar-yadav-abb468303">LinkedIn</a>
-          <a href="mailto:sunilkumar62001197@gmail.com">Email</a>
-        </div>
-      </div>
-    </footer>
+<article class="card project" style="--i:3" data-tags="mern">
+<div class="browser">
+<div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">github.com/wineerteam/Callback-Desk_sky</span><span class="live"><i></i>Code</span></div>
+<button class="shot" type="button" aria-label="Open Vomyra preview"><img src="images/vomyra-home.png" alt="Vomyra Callback Desk homepage screenshot" onerror="this.closest('.shot').classList.add('noimg');this.remove()"><span class="shot-fallback">VD</span><span class="shot-zoom">Click to expand</span></button>
+</div>
+<div><h3>Vomyra Callback Desk</h3><p><mark>MERN</mark> callback management app with <mark>20 passing tests</mark>.</p><div class="tags"><span>MERN</span><span>Testing</span></div><div class="btns"><a class="btn" href="https://github.com/wineerteam/Callback-Desk_sky" target="_blank" rel="noopener noreferrer">GitHub Repository <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><a class="btn alt" href="https://drive.google.com/file/d/1iGEj48J6C78jA3eaP6zo8QiyBA6DyERV/view" target="_blank" rel="noopener noreferrer"><svg class="ic" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg> Watch Demo Video</a></div></div>
+</article>
 
-  </div><!-- /page-wrap -->
+</div>
+</section>
 
-  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-  <script src="script.js"></script>
+<section id="skills">
+<h2 class="rv">Skills</h2>
+<p class="rv sub">Full Stack + <mark>AI/ML</mark> toolkit.</p>
+<div class="grid">
+<div class="card rv"><h3>Languages</h3><div class="tags"><span>C++</span><span>Java</span><span>Python</span><span>JavaScript</span><span>SQL</span></div></div>
+<div class="card rv"><h3>Frontend</h3><div class="tags"><span>React.js</span><span>HTML</span><span>CSS</span></div></div>
+<div class="card rv"><h3>Backend</h3><div class="tags"><span>Node.js</span><span>Express.js</span><span>FastAPI</span><span>REST APIs</span></div></div>
+<div class="card rv"><h3>Databases</h3><div class="tags"><span>MongoDB</span><span>MySQL</span><span>PostgreSQL</span><span>Supabase</span></div></div>
+<div class="card rv"><h3>AI / ML</h3><div class="tags"><span>Generative AI</span><span>LLMs</span><span>RAG</span><span>OpenCV</span><span>Gemini</span><span>Groq</span></div></div>
+<div class="card rv"><h3>Tools</h3><div class="tags"><span>Git</span><span>GitHub</span><span>Docker</span>Kubernetes (K8s)<span></div></div>
+</div>
+</section>
+
+<section id="coding">
+<h2 class="rv">Coding Profiles</h2>
+<p class="rv sub">Both <mark>LeetCode</mark> profiles separate. Practice and Contest not mixed.</p>
+<div class="grid">
+<div class="card rv"><h3>LeetCode Practice</h3><p>Primary profile for daily <mark>DSA practice</mark>.</p><a class="btn profile-btn" href="https://tinyurl.com/sunil-leetcode" target="_blank" rel="noopener noreferrer">Practice Profile</a></div>
+<div class="card rv"><h3>LeetCode Contest</h3><p>Secondary profile for <mark>contests</mark> and rating.</p><a class="btn profile-btn" href="https://tinyurl.com/sunil-leetcode2" target="_blank" rel="noopener noreferrer">Contest Profile</a></div>
+<div class="card rv"><h3>GitHub</h3><p>All projects, code and <mark>contributions</mark>.</p><a class="btn profile-btn" href="https://tinyurl.com/sunil-github" target="_blank" rel="noopener noreferrer">GitHub Profile</a></div>
+</div>
+<br>
+<div class="grid">
+<div class="card rv"><b>LeetCode Knight</b><p>800+ DSA problems solved</p></div>
+<div class="card rv"><b>AWS ImpactX Finalist</b><p>IIT Bombay TechFest 2025</p></div>
+<div class="card rv"><b>GFG DSA Finalist</b><p>GeeksforGeeks Challenge</p></div>
+<div class="card rv"><b>Codolio Top 3</b><p>Galgotias University</p></div>
+<div class="card rv"><b>Brand Ambassador</b><p>IIT Delhi</p></div>
+<div class="card rv"><b>Club Coordinator</b><p>Cybersecurity Club</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="rv">Let's Build Together</h2>
+<p class="rv sub">Open to <mark>internships</mark> and <mark>Software Engineer</mark> roles. Fill the form, I will get the mail.</p>
+<div class="grid">
+<div class="card rv">
+<p><b>Email:</b> sunilkumar62001197@gmail.com<br><b>Phone:</b> +91 6200119772</p>
+<div class="btns">
+<a class="btn" href="mailto:sunilkumar62001197@gmail.com">Email</a>
+<a class="btn alt" href="tel:+916200119772">Call</a>
+<a class="btn alt" href="https://www.linkedin.com/in/sunil-kumar-yadav-abb468303" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a class="btn alt" href="https://tinyurl.com/sunil-github" target="_blank" rel="noopener noreferrer">GitHub</a>
+</div>
+</div>
+<form class="card rv" id="contact-form">
+<label for="name">Your Name</label>
+<input type="text" id="name" name="from_name" placeholder="Enter your name" aria-label="Your name" required>
+<label for="email">Email Address</label>
+<input type="email" id="email" name="reply_to" placeholder="email@example.com" aria-label="Your email" required>
+<label for="message">Message</label>
+<textarea id="message" name="message" rows="4" placeholder="Your message here..." aria-label="Your message" required></textarea>
+<button class="btn" id="form-submit" type="submit"><span id="btn-text">Send Message</span></button>
+<p id="form-status" role="status"></p>
+</form>
+</div>
+</section>
+</main>
+
+<footer>© <span id="year"></span> Sunil Kumar Yadav · MERN Stack Developer With AI Engineer</footer>
+<a href="#home" class="top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg></a>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+<div class="lightbox-box" role="dialog" aria-modal="true" aria-label="Project preview">
+<div class="lightbox-head"><strong id="lbTitle">Project</strong><button class="btn alt" id="lbClose" type="button">Close</button></div>
+<div class="lightbox-imgwrap"><img id="lbImg" src="" alt="Project homepage large preview"></div>
+<p id="lbDesc" style="margin-top:12px"></p>
+<div class="btns" id="lbLinks"></div>
+<div class="lightbox-nav"><button class="btn alt" id="lbPrev" type="button">Prev</button><span id="lbCount">1 / 4</span><button class="btn alt" id="lbNext" type="button">Next</button></div>
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+$('#year').textContent=new Date().getFullYear();
+$('#menu').onclick=()=>$('#links').classList.toggle('open');
+$$('#links a').forEach(a=>a.onclick=()=>$('#links').classList.remove('open'));
+const moonSVG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+const sunSVG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>';
+function setTheme(d){document.documentElement.classList.toggle('dark',d);$('#theme').innerHTML=d?sunSVG:moonSVG;}
+setTheme(localStorage.getItem('theme')==='dark');
+$('#theme').onclick=()=>{const d=!document.documentElement.classList.contains('dark');localStorage.setItem('theme',d?'dark':'light');setTheme(d);};
+const roles=['MERN Stack Developer','AI Engineer','Competitive Programmer'];
+let r=0,c=0,st=1;
+function type(){$('#type').textContent=roles[r].slice(0,c);let w=st>0?80:40;if(c===roles[r].length&&st>0){st=-1;w=1600;}else if(c===0&&st<0){st=1;r=(r+1)%roles.length;}c+=st;setTimeout(type,w);}
+if(!calm)type();
+function count(el){const end=+el.dataset.n,dec=el.dataset.n.includes('.')?2:0,t0=performance.now();(function run(t){const p=Math.min(Math.max((t-t0)/1600,0),1);el.textContent=(end*(1-Math.pow(1-p,4))).toFixed(dec);if(p<1)requestAnimationFrame(run);})(t0);}
+const seen=new IntersectionObserver(l=>l.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');if(e.target.dataset.n&&!calm)count(e.target);seen.unobserve(e.target);}),{threshold:.15});
+$$('.rv,mark,[data-n]').forEach(el=>seen.observe(el));
+const spy=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting)$$('#links a').forEach(a=>a.classList.toggle('active',a.hash==='#'+e.target.id));}),{rootMargin:'-50% 0px -50% 0px'});
+$$('section[id]').forEach(s=>spy.observe(s));
+const ring=$('#ring');let mx=-99,my=-99,x=-99,y=-99;
+addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;});
+$$('a,button,.card').forEach(el=>{el.addEventListener('mouseenter',()=>ring.classList.add('big'));el.addEventListener('mouseleave',()=>ring.classList.remove('big'));});
+$$('.card').forEach(card=>card.addEventListener('mousemove',e=>{const b=card.getBoundingClientRect();card.style.setProperty('--x',e.clientX-b.left+'px');card.style.setProperty('--y',e.clientY-b.top+'px');}));
+const cv=$('#sun'),g=cv.getContext('2d'),golden=Math.PI*(3-Math.sqrt(5));
+function drawSun(){g.clearRect(0,0,cv.width,cv.height);const size=Math.min(cv.width,cv.height)/40;for(let i=1;i<300;i++){const a=i*golden;const d=size*Math.sqrt(i);g.beginPath();g.arc(cv.width*.9+Math.cos(a)*d,cv.height*.55+Math.sin(a)*d,2+i/90,0,7);g.fillStyle='rgba(242,183,5,.16)';g.fill();}}
+function resize(){cv.width=innerWidth;cv.height=innerHeight;drawSun();}
+addEventListener('resize',resize);resize();
+(function loop(){x+=(mx-x)*.18;y+=(my-y)*.18;ring.style.translate=`${x}px ${y}px`;requestAnimationFrame(loop);})();
+addEventListener('scroll',()=>{const max=document.documentElement.scrollHeight-innerHeight;$('#progress').style.transform=`scaleX(${scrollY/max})`;$('#toTop').classList.toggle('show',scrollY>600);},{passive:true});
+const heroSec=document.querySelector('.hero');
+if(heroSec&&matchMedia('(hover:hover)').matches&&!calm){heroSec.addEventListener('mousemove',e=>{const hv=document.querySelector('.hero-visual');if(!hv)return;const rct=hv.getBoundingClientRect();const dx=(e.clientX-(rct.left+rct.width/2))/rct.width;const dy=(e.clientY-(rct.top+rct.height/2))/rct.height;$$('.hero-mini,.hero-chip').forEach(el=>{const d=+el.dataset.depth||12;el.style.translate=`${dx*d}px ${dy*d}px`;});});}
+$$('.filter button').forEach(b=>b.onclick=()=>{$$('.filter button').forEach(z=>z.classList.remove('active'));b.classList.add('active');const f=b.dataset.filter;$$('.project').forEach(p=>{p.style.display=(f==='all'||p.dataset.tags.includes(f))?'':'none';});});
+const articles=[...document.querySelectorAll('.project')];
+const lb=$('#lightbox'),lbImg=$('#lbImg'),lbTitle=$('#lbTitle'),lbDesc=$('#lbDesc'),lbLinks=$('#lbLinks'),lbCount=$('#lbCount');
+let cur=0;
+function openLb(i){cur=(i+articles.length)%articles.length;const a=articles[cur];lbTitle.textContent=a.querySelector('h3').textContent;lbDesc.textContent=a.querySelector('p').textContent;const im=a.querySelector('.shot img');lbImg.src=im?im.src:'';lbImg.alt=lbTitle.textContent+' homepage large preview';lbLinks.innerHTML='';a.querySelectorAll('.btns a').forEach(link=>{lbLinks.appendChild(link.cloneNode(true));});lbCount.textContent=(cur+1)+' / '+articles.length;lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';}
+function closeLb(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');document.body.style.overflow='';}
+$$('.shot').forEach((s,i)=>s.onclick=()=>openLb(i));
+$('#lbClose').onclick=closeLb;
+$('#lbPrev').onclick=()=>openLb(cur-1);
+$('#lbNext').onclick=()=>openLb(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb();});
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowRight')openLb(cur+1);if(e.key==='ArrowLeft')openLb(cur-1);});
+(function(){emailjs.init('i0kKO1mvR8hFHJJic');})();
+let isSending=false;
+$('#contact-form').addEventListener('submit',function(e){
+e.preventDefault();
+if(isSending)return;
+if(!window.emailjs){$('#form-status').textContent='Email service failed to load. Please email me directly.';return;}
+isSending=true;
+const btn=$('#form-submit'),txt=$('#btn-text'),status=$('#form-status');
+btn.disabled=true;txt.textContent='Sending...';status.textContent='';
+emailjs.sendForm('service_syxpp6i','template_58zso9f',this).then(
+function(){status.textContent='Message sent successfully! Redirecting...';setTimeout(function(){window.location.href='thankyou.html';},1200);},
+function(){status.textContent='Failed to send. Please try again or email me directly.';btn.disabled=false;txt.textContent='Send Message';isSending=false;}
+);
+});
+</script>
 </body>
-
 </html>
